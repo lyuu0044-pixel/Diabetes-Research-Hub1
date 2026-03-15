@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>健康游戏 - Diabetes Research Hub</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="/">首页</a></li>
+            <li><a href="/news">最新新闻</a></li>
+            <li><a href="/papers">研究论文</a></li>
+            <li><a href="/discussion">社区讨论</a></li>
+            <li><a href="/ai-chat">AI 问答</a></li>
+            <li><a href="/games">健康游戏</a></li>
+        </ul>
+    </nav>
+    <h1>健康游戏</h1>
+    <div id="game-container">
+        <h2>血糖平衡挑战</h2>
+        <p>当前血糖值: <span id="glucose">100</span> mg/dL</p>
+        <button onclick="eat()">吃午餐 (+30)</button>
+        <button onclick="exercise()">快走运动 (-20)</button>
+        <div id="status">状态: 理想 (70 - 140)</div>
+    </div>
+
+    <script>
+        let glucose = 100;
+        function updateDisplay() {
+            document.getElementById('glucose').innerText = glucose;
+            let status = document.getElementById('status');
+            if (glucose < 70) status.innerText = "危险：低血糖！";
+            else if (glucose > 180) status.innerText = "危险：高血糖！";
+            else status.innerText = "状态: 理想";
+        }
+        function eat() { glucose += 30; updateDisplay(); }
+        function exercise() { glucose -= 20; updateDisplay(); }
+    </script>
+</body>
+</html>

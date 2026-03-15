@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>社区讨论 - Diabetes Research Hub</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="/">首页</a></li>
+            <li><a href="/news">最新新闻</a></li>
+            <li><a href="/papers">研究论文</a></li>
+            <li><a href="/discussion">社区讨论</a></li>
+            <li><a href="/ai-chat">AI 问答</a></li>
+            <li><a href="/games">健康游戏</a></li>
+        </ul>
+    </nav>
+    <h1>社区讨论区</h1>
+
+    <form method="POST" action="/discussion">
+        <input type="text" name="user" placeholder="你的名字" required>
+        <textarea name="text" placeholder="分享你的研究见解..." required></textarea>
+        <button type="submit">提交评论</button>
+    </form>
+
+    <hr>
+
+    <div class="comment-section">
+        {% for comment in comments %}
+            <div class="comment-card">
+                <strong>{{ comment.user }}</strong>:
+                <p>{{ comment.text }}</p>
+            </div>
+        {% endfor %}
+    </div>
+</body>
+</html>

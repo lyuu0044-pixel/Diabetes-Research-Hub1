@@ -1,3 +1,26 @@
+/* style.css */
+.comment-card {
+	border-left: 4px solid #005a8d;
+	background: #f4f7f9;
+	padding: 10px;
+	margin: 10px 0;
+	border-radius: 4px;
+}
+
+form {
+	display: flex;
+	flex-direction: column;
+	max-width: 400px;
+	gap: 10px;
+}
+/* style.css */
+.paper-card {
+	border: 1px solid #ddd;
+	padding: 15px;
+	margin: 10px 0;
+	border-radius: 8px;
+	background: #f9f9f9;
+}
 body { font-family: sans-serif; background: #f4f4f4; text-align: center; padding: 50px; }
 h1 { color: #005a8d; }
 nav { margin-top: 20px; }
