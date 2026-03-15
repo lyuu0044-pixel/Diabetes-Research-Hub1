@@ -1,14 +1,32 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <title>Diabetes Research Hub</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
-    <title>Diabetes Hub</title>
 </head>
 <body>
-    <h1>Welcome to the Diabetes Research Hub</h1>
-    <p>Founder: {{ name }}</p>
-    <nav>
-        <a href="/">Home</a> | <a href="/about">About</a>
-    </nav>
+    <header>
+        <h1>糖尿病研究中心 (Diabetes Research Hub)</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>关于本项目</h2>
+            <p>本平台旨在收集和分析糖尿病相关的研究数据，助力早期预防与健康管理。</p>
+        </section>
+
+        <section>
+            <h2>最新研究方向</h2>
+            <ul>
+                <li>基于大数据的血糖波动监测</li>
+                <li>糖尿病饮食干预研究</li>
+                <li>人工智能在糖尿病诊断中的应用</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Diabetes Research Hub</p>
+    </footer>
 </body>
 </html>
